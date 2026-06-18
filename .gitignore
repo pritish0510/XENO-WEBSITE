@@ -1,0 +1,29 @@
+# Environment
+node_modules/
+.env
+.env.local
+.env.*.local
+
+# Uploads and generated outputs
+backend/uploads/*
+backend/outputs/*
+!backend/uploads/.gitkeep
+!backend/outputs/.gitkeep
+
+# Build
+frontend/dist/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*

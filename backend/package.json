@@ -1,0 +1,23 @@
+{
+  "name": "transaction-data-validator-api",
+  "version": "1.0.0",
+  "description": "Backend API for Transaction Data Validator",
+  "main": "server.js",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parser": "^3.0.0",
+    "express": "^4.21.2",
+    "json2csv": "^6.0.0-alpha.2",
+    "multer": "^1.4.5-lts.1",
+    "archiver": "^7.0.1",
+    "uuid": "^11.0.3"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "requiredFields": [
+    "order_id",
+    "order_date",
+    "customer_phone",
+    "country_code",
+    "payment_method",
+    "product_id",
+    "quantity",
+    "amount",
+    "price"
+  ],
+  "phoneRules": {
+    "IN": { "digits": 10, "label": "India" },
+    "SG": { "digits": 8, "label": "Singapore" },
+    "US": { "digits": 10, "label": "United States" },
+    "UK": { "digits": 10, "label": "United Kingdom" },
+    "AU": { "digits": 9, "label": "Australia" }
+  },
+  "allowedPaymentMethods": [
+    "UPI",
+    "CARD",
+    "CASH",
+    "NETBANKING",
+    "WALLET"
+  ],
+  "dateFormats": [
+  "YYYY-MM-DD",
+  "DD/MM/YYYY",
+  "MM-DD-YYYY"
+  ],
+  "numericFields": [
+    "quantity",
+    "amount",
+    "price"
+  ],
+  "chunkThreshold": 1000,
+  "allowedFileTypes": [".csv"],
+  "maxFileSizeMB": 10
+}
